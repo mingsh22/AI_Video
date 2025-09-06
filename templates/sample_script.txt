@@ -1,0 +1,35 @@
+Hi there! 👋
+
+Looking for the perfect outfit that's both stylish and comfortable?
+
+This amazing [PRODUCT_NAME] is designed with premium materials and crafted for modern women who value both fashion and function.
+
+Whether you're heading to work, meeting friends, or enjoying a casual day out, this piece will make you look and feel incredible.
+
+Made with high-quality fabric that moves with you, it's the perfect addition to your wardrobe.
+
+Visit our store now and discover why thousands of customers love our collection.
+
+Plus, get 20% off your first order when you shop today!
+
+Don't miss out on this exclusive deal - your perfect outfit is just one click away! 🛍️
+
+---
+
+CUSTOMIZATION NOTES:
+- Replace [PRODUCT_NAME] with your actual product name
+- Adjust the product benefits to match your specific item
+- Modify the discount offer as needed
+- Keep the script under 25 seconds when spoken (approximately 150-200 words)
+- Consider your target audience tone (casual, professional, energetic, etc.)
+
+TIMING GUIDE:
+- This script should take approximately 20-25 seconds to read
+- Adjust speaking pace during audio generation for best results
+- For shorter videos (15-20 seconds), remove middle paragraph
+- For longer videos (30 seconds), add product-specific details
+
+VOICE RECOMMENDATIONS:
+- "nova" - Youthful, energetic (great for fashion/lifestyle)
+- "shimmer" - Soft, gentle (good for premium/luxury items)
+- "alloy" - Neutral, professional (versatile for all products)
